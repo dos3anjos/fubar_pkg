@@ -1,2 +1,2 @@
 # fubar_pkg
-Python Test package
+My Python Test package
